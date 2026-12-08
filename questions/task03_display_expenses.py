@@ -27,5 +27,8 @@ expenses = [
     {"category": "Transportation", "amount": 20000},
     {"category": "Entertainment", "amount": 100000},
 ]
-
 # Write your solution below
+print("No  Category                  Amount")
+
+for i, expense in enumerate(expenses, start=1):
+    print(f"{i:<4}{expense['category']:<26}{expense['amount']}")

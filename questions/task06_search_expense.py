@@ -37,5 +37,15 @@ expenses = [
     {"category": "Entertainment", "amount": 100000},
     {"category": "Food and Beverage", "amount": 30000},
 ]
-
 # Write your solution below
+search_category = input("Enter category: ")
+
+found = False
+
+for expense in expenses:
+    if expense["category"] == search_category:
+        print(f"{expense['category']} : Rp{expense['amount']}")
+        found = True
+
+if found == False:
+    print("Expense not found.")

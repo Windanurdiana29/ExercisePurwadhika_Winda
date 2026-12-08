@@ -33,5 +33,17 @@ expenses = [
     {"category": "Transportation", "amount": 20000},
     {"category": "Entertainment", "amount": 100000},
 ]
+# Write your solution below
+expenses = [
+    {"category": "Food and Beverage", "amount": 50000},
+    {"category": "Transportation", "amount": 20000},
+    {"category": "Entertainment", "amount": 100000},
+]
 
 # Write your solution below
+
+with open("data/expenses.txt", "w") as file:
+    for expense in expenses:
+        file.write(f"{expense['category']},{expense['amount']}\n")
+
+print("Expenses successfully saved.")
